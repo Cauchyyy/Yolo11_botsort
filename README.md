@@ -45,7 +45,7 @@ Videos were captured with an overhead camera above the tank (**above-water view*
 | Model | HOTA/% | MOTA/% | MOTP/% | IDF1/% | IDAcc/% | IDSW |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | IDM-BoT-SORT (Crucian carp) | **77.75** | 97.43 | 82.26 | **94.40** | **94.84** | 69 |
-| IDM-BoT-SORT (Largemouth bass) | 77.05 | 96.08 | 85.14 | 88.75 | 89.21 | 109 |
+| IDM-BoT-SORT (Largemouth bass) | 77.32 | 96.07 | 85.14 | 89.09 | 88.48 | 114 |
 
 The results show that the method maintains consistent individual identities under both sets of challenges; identity accuracy (IDF1 / IDAcc) is somewhat lower on the largemouth bass recordings, where bubble occlusion and close interactions are more severe.
 
